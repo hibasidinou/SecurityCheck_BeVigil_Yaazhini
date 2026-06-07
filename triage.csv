@@ -1,0 +1,6 @@
+ID,Composant,Vulnérabilité,Sévérité,Impact,Recommandation
+V1,AndroidManifest,allowBackup="true",Moyenne,Extraction données via ADB,Mettre allowBackup=false
+V2,Activités,Exported Activity,Élevée,Accès non autorisé aux écrans,Mettre android:exported=false
+V3,MyBroadCastReceiver,Exported Receiver,Élevée,Interception des intents système,Mettre android:exported=false
+V4,Code Source,Secrets codés en dur,Faible,Fuite d'identifiants,Supprimer les hardcoded secrets
+V5,Code Source,Anti-VM detected,Faible,Obfuscation,Utiliser des protections avancées
